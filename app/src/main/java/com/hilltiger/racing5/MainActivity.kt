@@ -17,7 +17,7 @@ class MainActivity : Activity() {
         setContentView(GameView())
     }
 
-    class GameView : View(this@MainActivity) {
+    inner class GameView : View(this@MainActivity) {
 
         private val p = Paint(Paint.ANTI_ALIAS_FLAG)
         private var speed = 0f
