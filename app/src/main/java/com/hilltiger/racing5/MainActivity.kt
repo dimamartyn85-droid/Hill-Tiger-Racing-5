@@ -47,7 +47,7 @@ class MainActivity : Activity() {
 
             for (x in 0..w.toInt() step 5) {
                 val y = h * .75f -
-                    sin((x + distance) * .006).toFloat() * 55f
+                    sin(((x + distance) * 0.006f).toDouble()).toFloat() * 55f
                 ground.lineTo(x.toFloat(), y)
             }
 
